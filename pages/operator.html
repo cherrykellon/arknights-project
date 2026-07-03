@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>干员查询 - Arknights明日方舟同人站</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/operator.css">
+</head>
+<body>
+
+<nav class="global-nav">
+  <div class="nav-logo">
+    <div class="nav-logo-left">
+      <img src="../logo2.png" alt="Logo2" class="logo-top">
+      <span>Arknights 资料图鉴站</span>
+    </div>
+    <img src="../logo.png" alt="Logo1" class="logo-side">
+  </div>
+  <ul class="nav-menu">
+    <li><a href="../index.html">首页</a></li>
+    <li><a href="operator.html" class="active">干员查询</a></li>
+    <li><a href="skin.html">时装回廊</a></li>
+    <li class="nav-dropdown">
+        <a href="event.html">最新活动 <span class="dropdown-arrow">▼</span></a>
+        <ul class="dropdown-menu">
+          <li><a href="event.html#news0">联动活动</a></li>
+          <li><a href="event.html#news1">全新故事集</a></li>
+          <li><a href="event.html#news2">全息作战矩阵</a></li>
+          <li><a href="event.html#news3">集成战略新主题</a></li>
+          <li><a href="event.html#news4">SideStory复刻</a></li>
+        </ul>
+      </li>
+    <li><a href="lore.html">设定档案</a></li>
+    <li><a href="message.html">留言板</a></li>
+  </ul>
+  <div class="nav-tools">
+    <!-- JS 动态生成 -->
+  </div>
+</nav>
+
+<main class="operator-page">
+  <div class="page-title-bar">
+    <h1>干员档案查询</h1>
+    <p>支持职业/星级/阵营筛选，全干员档案一览 · 共 <span id="totalCount">--</span> 位干员</p>
+  </div>
+
+  <section class="elite-swiper" data-reveal>
+    <h2 class="section-title">精英干员精选</h2>
+    <div class="elite-carousel-wrap" id="eliteCarouselWrap">
+      <div class="elite-carousel-track" id="eliteCarouselTrack">
+        <!-- JS 动态生成 -->
+      </div>
+      <button class="elite-carousel-btn prev-btn" id="eliteCarouselPrev">&lt;</button>
+      <button class="elite-carousel-btn next-btn" id="eliteCarouselNext">&gt;</button>
+    </div>
+  </section>
+
+  <div class="split-deco"></div>
+
+  <section class="filter-section">
+    <div class="search-box">
+      <input type="text" id="searchOperator" placeholder="输入干员代号检索（支持模糊搜索）">
+    </div>
+
+    <div class="filter-group">
+      <label>职业：</label>
+      <div class="tag-list job-tags">
+        <button class="active">全部</button>
+        <button>先锋</button>
+        <button>近卫</button>
+        <button>重装</button>
+        <button>狙击</button>
+        <button>术师</button>
+        <button>医疗</button>
+        <button>辅助</button>
+        <button>特种</button>
+      </div>
+    </div>
+
+    <div class="filter-group">
+      <label>星级：</label>
+      <div class="tag-list star-tags">
+        <button class="active">全部</button>
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>4</button>
+        <button>5</button>
+        <button>6</button>
+      </div>
+    </div>
+
+    <div class="filter-group">
+      <label>阵营：</label>
+      <div class="tag-list camp-tags" id="campTags">
+        <button class="active">全部</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="operator-list">
+    <div class="list-header">
+      <span class="list-count" id="filteredCount">0</span> 条结果
+    </div>
+    <div class="operator-list-box" id="operatorGrid">
+    </div>
+    <div class="load-more-wrap" id="loadMoreWrap" style="display:none;">
+      <button id="loadMoreBtn" class="load-more-btn">加载更多</button>
+      <button id="collapseBtn" class="load-more-btn collapse-btn" style="display:none;">收起</button>
+    </div>
+  </section>
+</main>
+
+<div class="global-modal" id="operatorModal">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+    <div class="modal-body">
+      <div class="operator-detail">
+        <div class="art-box">
+          <img src="" alt="干员精二立绘" id="detailArt">
+          <div class="art-actions">
+            <button class="collect-op-btn" data-id="">收藏干员</button>
+            <button class="save-art-btn">保存立绘</button>
+          </div>
+        </div>
+        <div class="info-box">
+          <h2>干员代号：<span class="op-id"></span></h2>
+          <div class="info-tags">
+            <span class="info-tag star-tag"></span>
+            <span class="info-tag job-tag"></span>
+            <span class="info-tag camp-tag"></span>
+          </div>
+          <div class="info-row"><span>性别：</span><span class="op-gender"></span></div>
+          <div class="info-row"><span>种族：</span><span class="op-race"></span></div>
+          <div class="info-row"><span>出身地：</span><span class="op-origin"></span></div>
+          <div class="info-row"><span>生日：</span><span class="op-birth"></span></div>
+          <div class="info-row"><span>身高：</span><span class="op-height"></span></div>
+          <div class="info-row"><span>矿石病：</span><span class="op-ill"></span></div>
+
+          <div class="phys-data">
+            <h4>作战与生理档案</h4>
+            <div class="phys-grid">
+              <div><label>战斗经验</label><span class="op-exp"></span></div>
+              <div><label>物理强度</label><span class="op-phy"></span></div>
+              <div><label>战场机动</label><span class="op-mob"></span></div>
+              <div><label>生理耐受</label><span class="op-tol"></span></div>
+              <div><label>战术规划</label><span class="op-tac"></span></div>
+              <div><label>战斗技巧</label><span class="op-skill"></span></div>
+              <div><label>源石技艺</label><span class="op-art"></span></div>
+              <div><label>体细胞融合率</label><span class="op-fuse"></span></div>
+              <div><label>血液结晶密度</label><span class="op-crys"></span></div>
+            </div>
+          </div>
+          <a href="skin.html" class="skin-link">查看该干员相关时装 &gt;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<button class="back-top"><img src="../top.png" alt="返回顶部"></button>
+
+<footer class="global-footer">
+  <div class="footer-nav">
+    <a href="../index.html">首页</a>
+    <a href="operator.html">干员</a>
+    <a href="skin.html">皮肤</a>
+    <a href="event.html">活动</a>
+    <a href="lore.html">设定</a>
+    <a href="message.html">留言板</a>
+  </div>
+  <div class="footer-desc">
+    <p>本网站为同人学习展示项目，所有素材版权归属鹰角网络，禁止商用</p>
+    <p>Arknights同人资料站 (c) 2026</p>
+  </div>
+</footer>
+
+<script src="../js/global.js"></script>
+<script src="../data/operator-data.js"></script>
+<script src="../js/operator.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+/* ==========================================
+   Arknights 同人站 - 设定档案样式 · 绿色系 · 直角
+   ========================================== */
+
+.world-view {
+  margin-bottom: 2rem;
+}
+
+.lore-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+}
+
+.lore-card {
+  background: var(--bg-card);
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+  transition: all var(--transition);
+}
+
+.lore-card:hover {
+  border-color: var(--accent-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.lore-card-icon-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin-bottom: 0.8rem;
+}
+
+.lore-card h3 {
+  margin-bottom: 0.6rem;
+  color: #e8f5e9;
+  font-size: 1.1rem;
+}
+
+.lore-card p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  font-size: 0.93rem;
+}
+
+/* 敌方图鉴 */
+.enemy-dex {
+  margin-bottom: 2rem;
+}
+
+.enemy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.2rem;
+}
+
+.enemy-item {
+  background: var(--bg-card);
+  overflow: hidden;
+  transition: all var(--transition);
+  border: 1px solid transparent;
+}
+
+.enemy-item:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+  border-color: var(--accent-dark);
+}
+
+.enemy-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.enemy-item .info {
+  padding: 1rem;
+}
+
+.enemy-item .info h4 {
+  margin-bottom: 0.5rem;
+  color: #e8f5e9;
+}
+
+.enemy-item .info p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.2rem;
+}
+
+.enemy-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 0.78rem;
+  margin-right: 0.3rem;
+}
+
+.tag-melee { background: rgba(248,113,113,0.15); color: #f87171; }
+.tag-range { background: rgba(74,222,128,0.15); color: #4ade80; }
+.tag-elite { background: rgba(163,230,53,0.15); color: #a3e635; }
+.tag-boss { background: rgba(250,204,21,0.15); color: #facc15; }
+
+/* 剧情文本库 */
+.story-archive {
+  margin-bottom: 3rem;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+}
+
+.story-card {
+  background: var(--bg-card);
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+  transition: all var(--transition);
+}
+
+.story-card:hover {
+  border-color: var(--accent-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.story-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.story-badge {
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.badge-main { background: #166534; }
+.badge-sidestory { background: #14532d; }
+.badge-event { background: #15803d; }
+
+.story-chapter {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.story-card h3 {
+  margin-bottom: 0.6rem;
+  font-size: 1.15rem;
+  color: #e8f5e9;
+}
+
+.story-card p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.story-read-btn {
+  padding: 0.5rem 1rem;
+  background: var(--accent-dark);
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.story-read-btn:hover {
+  background: var(--accent);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+  .lore-card-grid { grid-template-columns: 1fr; }
+  .story-grid { grid-template-columns: 1fr; }
+  .enemy-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+}

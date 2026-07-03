@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arknights 明日方舟同人资料站</title>
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+
+    <nav class="global-nav">
+        <div class="nav-logo">
+            <div class="nav-logo-left">
+                <img src="./logo2.png" alt="Logo2" class="logo-top">
+                <span>Arknights 资料图鉴站</span>
+            </div>
+            <img src="./logo.png" alt="Logo1" class="logo-side">
+        </div>
+        <ul class="nav-menu">
+            <li><a href="./index.html" class="active">首页</a></li>
+            <li><a href="./pages/operator.html">干员查询</a></li>
+            <li><a href="./pages/skin.html">时装回廊</a></li>
+            <li class="nav-dropdown">
+        <a href="./pages/event.html">最新活动 <span class="dropdown-arrow">▼</span></a>
+        <ul class="dropdown-menu">
+          <li><a href="./pages/event.html#news0">联动活动</a></li>
+          <li><a href="./pages/event.html#news1">全新故事集</a></li>
+          <li><a href="./pages/event.html#news2">全息作战矩阵</a></li>
+          <li><a href="./pages/event.html#news3">集成战略新主题</a></li>
+          <li><a href="./pages/event.html#news4">SideStory复刻</a></li>
+        </ul>
+      </li>
+            <li><a href="./pages/lore.html">设定档案</a></li>
+            <li><a href="./pages/message.html">留言板</a></li>
+        </ul>
+        <div class="nav-tools">
+            <!-- JS 动态生成登录/登出按钮 -->
+        </div>
+    </nav>
+
+    <main class="home-wrap">
+
+        <!-- 模块1：全屏Banner轮播 -->
+        <section class="banner-box">
+            <div class="banner-swiper" id="bannerSwiper">
+                <div class="swiper-item active">
+                    <img src="./重启锚点.jpg" alt="版本海报 - 重启锚点">
+                </div>
+                <div class="swiper-item">
+                    <img src="./联合寻访.jpg" alt="主线海报">
+                </div>
+                <div class="swiper-item">
+                    <img src="./涤墨作战.jpg" alt="活动限定海报 - 涤墨作战">
+                </div>
+                <div class="banner-overlay"></div>
+                <div class="banner-dots" id="bannerDots"></div>
+                <button class="banner-arrow prev" id="bannerPrev">&lt;</button>
+                <button class="banner-arrow next" id="bannerNext">&gt;</button>
+            </div>
+        </section>
+
+        <!-- PV播放区域 -->
+        <section class="pv-player">
+            <iframe class="pv-iframe" src="https://player.bilibili.com/player.html?isOutside=true&aid=116816282192256&bvid=BV1FZ7V6XEpT&cid=39428361405&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+            <div class="pv-desc">
+                <h3>最新活动预告【明日方舟×小马宝莉】</h3>
+                <p>魔法与友谊合作活动开启!</p>
+                <p> 活动时间：07月03日 16:00 - 07月13日 03:59</p>
+                <p> 活动说明：活动期间内，全平台PV播放量达到特定值可解锁活动家具、养成素材等奖励</p>
+            </div>
+        </section>
+
+        <div class="split-deco"></div>
+
+        <!-- 模块2：干员精选推荐区 -->
+        <section class="hot-operator" data-reveal>
+            <div class="title-row">
+                <h2 class="block-title">热门干员精选</h2>
+                <a href="./pages/operator.html" class="more-btn">查看全部干员 &gt;</a>
+            </div>
+            <div class="operator-scroll" id="hotOperatorScroll">
+                <!-- JS 动态生成 -->
+            </div>
+            <div class="scroll-btn">
+                <button class="prev-btn" id="opScrollPrev">&lt;</button>
+                <button class="next-btn" id="opScrollNext">&gt;</button>
+            </div>
+        </section>
+
+        <div class="split-deco"></div>
+
+        <!-- 模块3：时装回廊预览区 -->
+        <section class="skin-preview" data-reveal>
+            <div class="title-row">
+                <h2 class="block-title">精美时装预览</h2>
+                <a href="./pages/skin.html" class="more-btn">查看全部皮肤 &gt;</a>
+            </div>
+            <div class="skin-grid" id="skinPreviewGrid">
+                <!-- JS 动态生成 -->
+            </div>
+        </section>
+
+        <div class="split-deco"></div>
+
+        <!-- 模块4：最新活动资讯区 -->
+        <section class="event-news" data-reveal>
+            <h2 class="block-title">当前活动资讯</h2>
+            <div class="event-content">
+                <div class="event-poster">
+                    <img src="./重启锚点.jpg" alt="当期活动主视觉">
+                </div>
+                <div class="event-text">
+                    <h3>SideStory「重启锚点」</h3>
+                    <ul class="event-list">
+                        <li>全新活动关卡与剧情，探索未知区域的秘密</li>
+                        <li>新干员登场：活动关卡获取、限时寻访概率UP</li>
+                        <li>限定奖励：活动勋章、专属时装、主题家具套装</li>
+                        <li>全新机制：特殊作战环境、隐藏剧情解锁条件</li>
+                    </ul>
+                    <a href="./pages/event.html" class="more-btn">查看全部往期活动 &gt;</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 大图预览弹窗 -->
+    <div class="global-modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body" style="text-align:center;">
+                <img src="" alt="预览大图" style="width:100%;" id="modalPreviewImg">
+                <p style="margin-top:1rem;color:#94a89a;" id="modalPreviewName"></p>
+            </div>
+        </div>
+    </div>
+
+    <button class="back-top"><img src="./top.png" alt="返回顶部"></button>
+
+    <footer class="global-footer">
+        <div class="footer-nav">
+            <a href="./index.html">首页</a>
+            <a href="./pages/operator.html">干员</a>
+            <a href="./pages/skin.html">皮肤</a>
+            <a href="./pages/event.html">活动</a>
+            <a href="./pages/lore.html">设定</a>
+            <a href="./pages/message.html">留言板</a>
+        </div>
+        <div class="footer-desc">
+            <p>本网站为同人学习展示项目，所有《明日方舟》相关原画、角色、剧情版权归属鹰角网络，禁止商用</p>
+            <p>Arknights同人资料站 (c) 2026 前端练手项目</p>
+        </div>
+    </footer>
+
+    <script src="./js/global.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+</html>

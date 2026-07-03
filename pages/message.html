@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>留言板 - Arknights明日方舟同人站</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/message.css">
+</head>
+<body>
+
+<nav class="global-nav">
+  <div class="nav-logo">
+    <div class="nav-logo-left">
+      <img src="../logo2.png" alt="Logo2" class="logo-top">
+      <span>Arknights 资料图鉴站</span>
+    </div>
+    <img src="../logo.png" alt="Logo1" class="logo-side">
+  </div>
+  <ul class="nav-menu">
+    <li><a href="../index.html">首页</a></li>
+    <li><a href="operator.html">干员查询</a></li>
+    <li><a href="skin.html">时装回廊</a></li>
+    <li class="nav-dropdown">
+        <a href="event.html">最新活动 <span class="dropdown-arrow">▼</span></a>
+        <ul class="dropdown-menu">
+          <li><a href="event.html#news0">联动活动</a></li>
+          <li><a href="event.html#news1">全新故事集</a></li>
+          <li><a href="event.html#news2">全息作战矩阵</a></li>
+          <li><a href="event.html#news3">集成战略新主题</a></li>
+          <li><a href="event.html#news4">SideStory复刻</a></li>
+        </ul>
+      </li>
+    <li><a href="lore.html">设定档案</a></li>
+    <li><a href="message.html" class="active">留言板</a></li>
+  </ul>
+  <div class="nav-tools">
+    <!-- JS 动态生成 -->
+  </div>
+</nav>
+
+<main class="message-page">
+  <div class="page-title-bar">
+    <h1>玩家留言板</h1>
+    <p>分享你的干员心得、皮肤评价、活动体验 · 共 <span id="totalMsg">0</span> 条留言</p>
+  </div>
+
+  <section class="post-area" data-reveal>
+    <div class="post-form">
+      <div class="form-row">
+        <input type="text" id="userName" placeholder="你的昵称（留空则为匿名博士）" maxlength="20">
+        <div class="char-count"><span id="nameCount">0</span>/20</div>
+      </div>
+      <div class="form-row">
+        <textarea id="msgContent" rows="4" placeholder="想说点什么……（支持换行，最多500字）" maxlength="500"></textarea>
+        <div class="char-count"><span id="msgCount">0</span>/500</div>
+      </div>
+      <div class="form-actions">
+        <button id="postBtn">发布留言</button>
+        <span class="form-hint">文明发言，理性讨论</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="msg-list" data-reveal>
+    <h2 class="section-title">最新留言</h2>
+    <div class="msg-items" id="msgContainer">
+      <!-- JS 渲染 -->
+    </div>
+    <div class="pagination" id="pagination">
+      <!-- JS 渲染 -->
+    </div>
+  </section>
+</main>
+
+<button class="back-top"><img src="../top.png" alt="返回顶部"></button>
+
+<footer class="global-footer">
+  <div class="footer-nav">
+    <a href="../index.html">首页</a>
+    <a href="operator.html">干员</a>
+    <a href="skin.html">皮肤</a>
+    <a href="event.html">活动</a>
+    <a href="lore.html">设定</a>
+    <a href="message.html">留言板</a>
+  </div>
+  <div class="footer-desc">
+    <p>本网站为同人学习展示项目，所有素材版权归属鹰角网络，禁止商用</p>
+    <p>Arknights同人资料站 (c) 2026</p>
+  </div>
+</footer>
+
+<script src="../js/global.js"></script>
+<script src="../js/message.js"></script>
+</body>
+</html>

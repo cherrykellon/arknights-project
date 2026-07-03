@@ -1,0 +1,194 @@
+/* ==========================================
+   Arknights 同人站 - 品牌详情页样式
+   ========================================== */
+
+.skin-detail-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.back-link {
+  padding: 1.5rem 0 1rem;
+}
+
+.back-link a {
+  color: var(--accent);
+  font-size: 0.95rem;
+}
+
+.back-link a:hover {
+  color: var(--accent-hover);
+}
+
+/* 品牌横幅 */
+.brand-banner-wrap {
+  display: flex;
+  background: #0a0a0a;
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+
+.banner-img-box {
+  flex: 0 0 70%;
+}
+
+.banner-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 300px;
+}
+
+.brand-desc-box {
+  flex: 0 0 30%;
+  padding: 28px 18px;
+  background: #0a0a0a;
+  color: #ccc;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.brand-desc-box img {
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.brand-tag {
+  text-align: center;
+}
+
+.brand-tag span {
+  background: #111;
+  color: #fff;
+  padding: 4px 14px;
+  font-size: 0.9rem;
+}
+
+.brand-desc-text {
+  line-height: 1.8;
+  font-size: 13px;
+  color: #aaa;
+  white-space: pre-line;
+}
+
+/* 皮肤列表 */
+.series-skin-list .list-title {
+  margin-bottom: 20px;
+  color: #cbd5e0;
+}
+
+.series-skin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.series-skin-item {
+  background: var(--bg-card);
+  overflow: hidden;
+  text-align: center;
+  transition: all var(--transition);
+  border: 1px solid transparent;
+}
+
+.series-skin-item .skin-tag {
+  background: #15803d;
+  color: #fff;
+  font-size: 10px;
+  padding: 1px 6px;
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.series-skin-item img {
+  width: 100%;
+  height: auto;
+  max-height: 260px;
+  object-fit: contain;
+}
+
+.series-skin-item .skin-name {
+  padding: 4px 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.skin-btn-group {
+  display: flex;
+  gap: 4px;
+  padding: 0 4px 8px;
+  justify-content: center;
+}
+
+.skin-btn-group button {
+  padding: 3px 8px;
+  font-size: 11px;
+}
+
+.view-full-btn {
+  background: var(--accent-dark);
+  color: #fff;
+}
+
+.view-full-btn:hover {
+  background: var(--accent);
+}
+
+.collect-skin-btn {
+  background: var(--border-color);
+  color: var(--text-secondary);
+}
+
+.collect-skin-btn:hover {
+  background: var(--border-light);
+  color: #fff;
+}
+
+.collect-skin-btn.collected {
+  background: var(--danger);
+  color: #fff;
+}
+
+/* 大图弹窗 */
+.big-img {
+  width: 100%;
+  margin-bottom: 1rem;
+  max-height: 70vh;
+  object-fit: contain;
+  background: #000;
+}
+
+.img-info {
+  text-align: center;
+}
+
+.img-info h3 {
+  margin-bottom: 0.4rem;
+}
+
+.img-info p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.save-btn {
+  background: var(--accent-dark);
+  padding: 0.6rem 1.5rem;
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+}
+
+.save-btn:hover {
+  background: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .brand-banner-wrap {
+    flex-direction: column;
+  }
+  .banner-img-box { flex: none; width: 100%; }
+  .brand-desc-box { flex: none; width: 100%; }
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>设定档案 - Arknights明日方舟同人站</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/lore.css">
+</head>
+<body>
+
+<nav class="global-nav">
+  <div class="nav-logo">
+    <div class="nav-logo-left">
+      <img src="../logo2.png" alt="Logo2" class="logo-top">
+      <span>Arknights 资料图鉴站</span>
+    </div>
+    <img src="../logo.png" alt="Logo1" class="logo-side">
+  </div>
+  <ul class="nav-menu">
+    <li><a href="../index.html">首页</a></li>
+    <li><a href="operator.html">干员查询</a></li>
+    <li><a href="skin.html">时装回廊</a></li>
+    <li class="nav-dropdown">
+        <a href="event.html">最新活动 <span class="dropdown-arrow">▼</span></a>
+        <ul class="dropdown-menu">
+          <li><a href="event.html#news0">联动活动</a></li>
+          <li><a href="event.html#news1">全新故事集</a></li>
+          <li><a href="event.html#news2">全息作战矩阵</a></li>
+          <li><a href="event.html#news3">集成战略新主题</a></li>
+          <li><a href="event.html#news4">SideStory复刻</a></li>
+        </ul>
+      </li>
+    <li><a href="lore.html" class="active">设定档案</a></li>
+    <li><a href="message.html">留言板</a></li>
+  </ul>
+  <div class="nav-tools">
+    <!-- JS 动态生成 -->
+  </div>
+</nav>
+
+<main class="lore-page">
+  <div class="page-title-bar">
+    <h1>泰拉世界设定档案</h1>
+    <p>世界观、各大势力、敌方单位、剧情文本收录</p>
+  </div>
+
+  <section class="world-view" data-reveal>
+    <h2 class="section-title">世界观总览</h2>
+    <div class="lore-card-grid">
+      <div class="lore-card">
+        <img src="../纪念图2.jpg" alt="源石" class="lore-card-icon-img">
+        <h3>矿石病与源石</h3>
+        <p>源石是泰拉世界的核心能源，也是灾难与疾病的根源。矿石病感染者体内源石结晶不断增长，最终夺走生命。感染者被社会排斥，罗德岛致力于寻找治疗方法与共存之道。</p>
+      </div>
+      <div class="lore-card">
+        <img src="../纪念图4.jpg" alt="势力" class="lore-card-icon-img">
+        <h3>各大势力</h3>
+        <p>维多利亚、叙拉古、莱塔尼亚、乌萨斯、炎、龙门、卡西米尔等多方势力割据。政治与利益交织，感染者与普通人之间的鸿沟日益加深，推动整个世界剧情走向。</p>
+      </div>
+      <div class="lore-card">
+        <img src="../纪念图3.png" alt="罗德岛" class="lore-card-icon-img">
+        <h3>罗德岛</h3>
+        <p>罗德岛是一所致力于矿石病研究与治疗的医药公司，同时也是感染者的庇护所。在凯尔希医生的带领下，罗德岛活跃于泰拉各地，应对天灾与人为危机。</p>
+      </div>
+      <div class="lore-card">
+        <img src="../纪念图1.jpg" alt="整合运动" class="lore-card-icon-img">
+        <h3>整合运动</h3>
+        <p>以感染者为主体的武装组织，曾由塔露拉领导，旨在以暴力手段为感染者争取权利。虽然经历了分裂与重组，其影响力仍在泰拉各地延续。</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="split-deco"></div>
+
+  <section class="enemy-dex" data-reveal>
+    <h2 class="section-title">敌方单位图鉴</h2>
+    <div class="enemy-grid" id="enemyGrid">
+      <!-- JS 动态渲染 -->
+    </div>
+  </section>
+
+  <div class="split-deco"></div>
+
+  <section class="story-archive" data-reveal>
+    <h2 class="section-title">剧情文本库</h2>
+    <div class="story-grid">
+      <div class="story-card">
+        <div class="story-card-header">
+          <span class="story-badge badge-main">主线</span>
+          <span class="story-chapter">第10章</span>
+        </div>
+        <h3>破碎日冕</h3>
+        <p>维多利亚篇高潮——萨卡兹王庭的阴谋浮出水面，罗德岛与各方势力汇聚伦蒂尼姆。王权的争夺、感染者的命运、大地的未来，一切将在破碎的日冕下揭晓。</p>
+        <button class="story-read-btn">阅读全文</button>
+      </div>
+      <div class="story-card">
+        <div class="story-card-header">
+          <span class="story-badge badge-sidestory">SideStory</span>
+          <span class="story-chapter">孤星</span>
+        </div>
+        <h3>孤星</h3>
+        <p>莱茵生命篇——天空中的秘密实验室、被掩盖的真相、科学与人性的边界。当一颗孤星从天空中坠落，它所揭示的将改变一切。</p>
+        <button class="story-read-btn">阅读全文</button>
+      </div>
+      <div class="story-card">
+        <div class="story-card-header">
+          <span class="story-badge badge-event">故事集</span>
+          <span class="story-chapter">如我所见</span>
+        </div>
+        <h3>如我所见</h3>
+        <p>多个短篇故事的合集，从不同干员的视角展现泰拉世界的日常与危机。每个人都有属于自己的故事，每个故事都值得被聆听。</p>
+        <button class="story-read-btn">阅读全文</button>
+      </div>
+      <div class="story-card">
+        <div class="story-card-header">
+          <span class="story-badge badge-main">主线</span>
+          <span class="story-chapter">第9章</span>
+        </div>
+        <h3>风暴瞭望</h3>
+        <p>维多利亚篇序章——随着罗德岛深入维多利亚，政治暗流涌动，各方势力伺机而动。风暴即将来临，谁又能成为真正的瞭望者？</p>
+        <button class="story-read-btn">阅读全文</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<button class="back-top"><img src="../top.png" alt="返回顶部"></button>
+
+<footer class="global-footer">
+  <div class="footer-nav">
+    <a href="../index.html">首页</a>
+    <a href="operator.html">干员</a>
+    <a href="skin.html">皮肤</a>
+    <a href="event.html">活动</a>
+    <a href="lore.html">设定</a>
+    <a href="message.html">留言板</a>
+  </div>
+  <div class="footer-desc">
+    <p>本网站为同人学习展示项目，所有素材版权归属鹰角网络，禁止商用</p>
+    <p>Arknights同人资料站 (c) 2026</p>
+  </div>
+</footer>
+
+<script src="../js/global.js"></script>
+<script src="../js/lore.js"></script>
+</body>
+</html>

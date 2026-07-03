@@ -1,0 +1,246 @@
+/* ==========================================
+   Arknights 同人站 - 活动页样式 · 绿色系 · 直角
+   ========================================== */
+
+.event-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* 时间线导览 */
+.timeline-track {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 1.5rem 0;
+  overflow-x: auto;
+}
+
+.timeline-item {
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.timeline-dot {
+  width: 56px;
+  height: 56px;
+  background: var(--accent-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.5rem;
+  font-weight: bold;
+  font-size: 1.3rem;
+  transition: all var(--transition);
+  border: 2px solid transparent;
+}
+
+.timeline-item:hover .timeline-dot {
+  background: var(--accent);
+  border-color: var(--accent-hover);
+  box-shadow: 0 0 12px rgba(74,222,128,0.4);
+}
+
+.timeline-text {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.timeline-connector {
+  width: 50px;
+  height: 2px;
+  background: var(--border-color);
+  margin: 0 0.5rem 1.5rem;
+}
+
+/* 通讯内容 */
+.news-list {
+  margin-bottom: 2rem;
+}
+
+.news-block {
+  background: var(--bg-card);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--border-color);
+  transition: border-color var(--transition);
+}
+
+.news-block:hover {
+  border-color: var(--accent-dark);
+}
+
+.news-header {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.news-header h3 {
+  color: #e8f5e9;
+  font-size: 1.15rem;
+}
+
+.news-badge {
+  padding: 3px 10px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.badge-crossover { background: #166534; color: #4ade80; }
+.badge-story { background: #14532d; color: #86efac; }
+.badge-combat { background: #1a3a20; color: #4ade80; }
+.badge-rogue { background: #1e4a1e; color: #a3e635; }
+.badge-rerun { background: #164e33; color: #6ee7b7; }
+
+.news-body {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.news-img {
+  flex-shrink: 0;
+}
+
+.news-img img {
+  width: 380px;
+  object-fit: cover;
+}
+
+.news-text {
+  flex: 1;
+}
+
+.news-text p {
+  line-height: 1.75;
+  margin-bottom: 0.4rem;
+  color: var(--text-secondary);
+  font-size: 0.93rem;
+}
+
+.link-tip {
+  color: var(--accent);
+  font-size: 0.85rem;
+  margin-top: 8px !important;
+}
+
+/* 注意提示框 */
+.warn-box {
+  background: rgba(163,230,53,0.06);
+  padding: 1rem;
+  margin: 12px 0;
+  border: 1px solid rgba(163,230,53,0.15);
+}
+
+.warn-box h4 {
+  color: var(--accent);
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.warn-box p {
+  font-size: 0.85rem !important;
+  margin-bottom: 4px !important;
+}
+
+/* 奖励区域 */
+.reward-box {
+  background: var(--bg-card);
+  padding: 2rem;
+  text-align: center;
+  border: 1px solid var(--accent-dark);
+  margin-bottom: 3rem;
+}
+
+.reward-icon-img {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 0.8rem;
+}
+
+.reward-box h3 {
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.reward-items {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.reward-item {
+  background: rgba(74,222,128,0.08);
+  padding: 0.6rem 1.5rem;
+  border: 1px solid rgba(74,222,128,0.15);
+}
+
+.reward-amount {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--accent);
+  margin-right: 0.3rem;
+}
+
+.reward-meta {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+}
+
+/* 往期活动 */
+.past-events {
+  margin-bottom: 3rem;
+}
+
+.past-event-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.past-event-card {
+  background: var(--bg-card);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all var(--transition);
+  border: 1px solid transparent;
+}
+
+.past-event-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+  border-color: var(--accent-dark);
+}
+
+.past-event-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.past-event-card span {
+  display: block;
+  padding: 0.8rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .news-body { flex-direction: column; }
+  .news-img img { width: 100%; max-height: 200px; }
+  .past-event-grid { grid-template-columns: repeat(2, 1fr); }
+  .timeline-track { justify-content: flex-start; }
+}
+
+@media (max-width: 500px) {
+  .event-stats { flex-wrap: wrap; gap: 0.8rem; }
+  .reward-items { flex-direction: column; gap: 0.8rem; }
+  .past-event-grid { grid-template-columns: 1fr; }
+}

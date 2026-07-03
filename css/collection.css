@@ -1,0 +1,298 @@
+/* ==========================================
+   Arknights 同人站 - 收藏页样式
+   绿色系 · 直角风格 · 与全局统一
+   ========================================== */
+
+/* ========== 分类切换标签 ========== */
+.collection-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.col-tab {
+  padding: 0.7rem 1.6rem;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  transition: color var(--transition);
+}
+
+.col-tab:hover {
+  color: var(--accent-hover);
+}
+
+.col-tab::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width var(--transition);
+}
+
+.col-tab.active {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.col-tab.active::after {
+  width: 70%;
+}
+
+/* ========== 面板切换 ========== */
+.col-panel {
+  display: none;
+}
+
+.col-panel.active {
+  display: block;
+  animation: fadeInUp 0.4s ease backwards;
+}
+
+/* ========== 卡片网格 ========== */
+.col-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.2rem;
+}
+
+/* ========== 干员卡片 ========== */
+.col-op-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.col-op-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--border-light);
+}
+
+.col-op-card .card-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: #0a100c;
+  display: block;
+}
+
+.col-op-card .card-img[src=""],
+.col-op-card .card-img:not([src]) {
+  background: var(--bg-deep);
+}
+
+.col-op-card .card-body {
+  padding: 0.8rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.col-op-card .card-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.col-op-card .card-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.col-op-card .card-star {
+  color: var(--gold);
+}
+
+.col-op-card .card-job {
+  padding: 0.15rem 0.5rem;
+  background: var(--border-color);
+  font-size: 0.75rem;
+}
+
+/* 移除收藏按钮 */
+.col-op-card .remove-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 28px;
+  height: 28px;
+  background: rgba(0,0,0,0.7);
+  border: 1px solid var(--border-color);
+  color: var(--danger);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity var(--transition), background var(--transition);
+}
+
+.col-op-card:hover .remove-btn {
+  opacity: 1;
+}
+
+.col-op-card .remove-btn:hover {
+  background: rgba(248, 113, 113, 0.2);
+  border-color: var(--danger);
+}
+
+/* ========== 皮肤卡片 ========== */
+.col-skin-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.col-skin-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--border-light);
+}
+
+.col-skin-card .card-img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background: #0a100c;
+  display: block;
+}
+
+.col-skin-card .card-body {
+  padding: 0.8rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.col-skin-card .card-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.col-skin-card .card-brand {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.col-skin-card .card-tag {
+  font-size: 0.75rem;
+  color: var(--accent);
+  padding: 0.1rem 0.4rem;
+  border: 1px solid var(--accent-dark);
+  display: inline-block;
+  width: fit-content;
+}
+
+.col-skin-card .remove-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 28px;
+  height: 28px;
+  background: rgba(0,0,0,0.7);
+  border: 1px solid var(--border-color);
+  color: var(--danger);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity var(--transition), background var(--transition);
+}
+
+.col-skin-card:hover .remove-btn {
+  opacity: 1;
+}
+
+.col-skin-card .remove-btn:hover {
+  background: rgba(248, 113, 113, 0.2);
+  border-color: var(--danger);
+}
+
+/* ========== 空状态 ========== */
+.col-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.col-empty .empty-icon {
+  font-size: 3rem;
+  color: var(--border-light);
+  margin-bottom: 1rem;
+}
+
+.col-empty p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.go-link {
+  color: var(--accent);
+  font-size: 0.95rem;
+  transition: color var(--transition);
+}
+
+.go-link:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+/* ========== Toast 提示已移入 global.js 统一管理 ========== */
+
+/* ========== 响应式 ========== */
+@media (max-width: 700px) {
+  .col-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 0.8rem;
+  }
+
+  .col-tab {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .col-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.6rem;
+  }
+
+  .col-op-card .card-name,
+  .col-skin-card .card-name {
+    font-size: 0.8rem;
+  }
+}

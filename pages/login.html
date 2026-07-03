@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录 - Arknights明日方舟同人站</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+
+<nav class="global-nav">
+  <div class="nav-logo">
+    <div class="nav-logo-left">
+      <img src="../logo2.png" alt="Logo2" class="logo-top">
+      <span>Arknights 资料图鉴站</span>
+    </div>
+    <img src="../logo.png" alt="Logo1" class="logo-side">
+  </div>
+  <ul class="nav-menu">
+    <li><a href="../index.html">首页</a></li>
+    <li><a href="operator.html">干员查询</a></li>
+    <li><a href="skin.html">时装回廊</a></li>
+    <li class="nav-dropdown">
+        <a href="event.html">最新活动 <span class="dropdown-arrow">▼</span></a>
+        <ul class="dropdown-menu">
+          <li><a href="event.html#news0">联动活动</a></li>
+          <li><a href="event.html#news1">全新故事集</a></li>
+          <li><a href="event.html#news2">全息作战矩阵</a></li>
+          <li><a href="event.html#news3">集成战略新主题</a></li>
+          <li><a href="event.html#news4">SideStory复刻</a></li>
+        </ul>
+      </li>
+    <li><a href="lore.html">设定档案</a></li>
+    <li><a href="message.html">留言板</a></li>
+  </ul>
+  <div class="nav-tools">
+    <!-- JS 动态生成 -->
+  </div>
+</nav>
+
+<main class="login-page">
+  <div class="login-container">
+
+    <!-- 标签切换 -->
+    <div class="login-tabs">
+      <button class="login-tab active" data-tab="login">登录</button>
+      <button class="login-tab" data-tab="register">注册</button>
+    </div>
+
+    <!-- 登录表单 -->
+    <form class="login-form active" id="loginForm" novalidate>
+      <div class="form-group">
+        <label for="loginUser">用户名</label>
+        <input type="text" id="loginUser" placeholder="请输入用户名" maxlength="20" autocomplete="username" required>
+        <span class="form-error" id="loginUserError"></span>
+      </div>
+      <div class="form-group">
+        <label for="loginPass">密码</label>
+        <input type="password" id="loginPass" placeholder="请输入密码" maxlength="30" autocomplete="current-password" required>
+        <span class="form-error" id="loginPassError"></span>
+      </div>
+      <div class="form-error global-error" id="loginGlobalError"></div>
+      <button type="submit" class="submit-btn">登 录</button>
+      <p class="form-switch">还没有账号？<a href="javascript:;" class="switch-link" data-to="register">立即注册</a></p>
+    </form>
+
+    <!-- 注册表单 -->
+    <form class="login-form" id="registerForm" novalidate>
+      <div class="form-group">
+        <label for="regUser">用户名</label>
+        <input type="text" id="regUser" placeholder="2-20个字符" maxlength="20" autocomplete="off" required>
+        <span class="form-error" id="regUserError"></span>
+      </div>
+      <div class="form-group">
+        <label for="regPass">密码</label>
+        <input type="password" id="regPass" placeholder="4-30个字符" maxlength="30" autocomplete="new-password" required>
+        <span class="form-error" id="regPassError"></span>
+      </div>
+      <div class="form-group">
+        <label for="regPass2">确认密码</label>
+        <input type="password" id="regPass2" placeholder="请再次输入密码" maxlength="30" autocomplete="new-password" required>
+        <span class="form-error" id="regPass2Error"></span>
+      </div>
+      <div class="form-error global-error" id="regGlobalError"></div>
+      <button type="submit" class="submit-btn">注 册</button>
+      <p class="form-switch">已有账号？<a href="javascript:;" class="switch-link" data-to="login">立即登录</a></p>
+    </form>
+
+  </div>
+</main>
+
+<footer class="global-footer">
+  <div class="footer-nav">
+    <a href="../index.html">首页</a>
+    <a href="operator.html">干员</a>
+    <a href="skin.html">皮肤</a>
+    <a href="event.html">活动</a>
+    <a href="lore.html">设定</a>
+    <a href="message.html">留言板</a>
+  </div>
+  <div class="footer-desc">
+    <p>本网站为同人学习展示项目，所有素材版权归属鹰角网络，禁止商用</p>
+    <p>Arknights同人资料站 (c) 2026</p>
+  </div>
+</footer>
+
+<script src="../js/global.js"></script>
+<script src="../js/login.js"></script>
+</body>
+</html>

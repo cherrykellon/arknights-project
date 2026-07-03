@@ -1,0 +1,232 @@
+/* ==========================================
+   Arknights 同人站 - 登录/注册页样式
+   绿色系 · 直角风格 · 与全局统一
+   ========================================== */
+
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 70px - 160px);
+  padding: 3rem 1rem;
+}
+
+/* ========== 登录卡片容器 ========== */
+.login-container {
+  width: 100%;
+  max-width: 420px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  padding: 2.5rem 2rem;
+  position: relative;
+  box-shadow: var(--shadow-lg);
+}
+
+/* 顶部装饰线 */
+.login-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(to right, transparent, var(--accent), transparent);
+}
+
+/* ========== 标签切换 ========== */
+.login-tabs {
+  display: flex;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.login-tab {
+  flex: 1;
+  padding: 0.7rem;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  transition: color var(--transition);
+}
+
+.login-tab:hover {
+  color: var(--accent-hover);
+}
+
+.login-tab::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width var(--transition);
+}
+
+.login-tab.active {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.login-tab.active::after {
+  width: 60%;
+}
+
+/* ========== 表单 ========== */
+.login-form {
+  display: none;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.login-form.active {
+  display: flex;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.5px;
+}
+
+.form-group input {
+  padding: 0.75rem 1rem;
+  background: #0a100c;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  transition: border-color var(--transition);
+}
+
+.form-group input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(74, 222, 128, 0.1);
+}
+
+.form-group input::placeholder {
+  color: var(--text-muted);
+}
+
+/* 错误提示 */
+.form-error {
+  font-size: 0.8rem;
+  color: var(--danger);
+  min-height: 1rem;
+  display: none;
+}
+
+.form-error.show {
+  display: block;
+}
+
+.global-error {
+  text-align: center;
+  font-size: 0.88rem;
+  padding: 0.5rem;
+  background: rgba(248, 113, 113, 0.1);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+}
+
+.global-error.show {
+  display: block;
+}
+
+/* 提交按钮 */
+.submit-btn {
+  padding: 0.8rem;
+  background: var(--accent-dark);
+  color: var(--text-primary);
+  font-size: 1rem;
+  letter-spacing: 2px;
+  border: 1px solid var(--accent);
+  cursor: pointer;
+  transition: all var(--transition);
+  margin-top: 0.3rem;
+}
+
+.submit-btn:hover {
+  background: #15803d;
+  color: var(--accent-hover);
+  box-shadow: 0 0 12px rgba(74, 222, 128, 0.15);
+}
+
+.submit-btn:active {
+  transform: scale(0.98);
+}
+
+/* 表单底部切换链接 */
+.form-switch {
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-top: 0.3rem;
+}
+
+.switch-link {
+  color: var(--accent);
+  cursor: pointer;
+  transition: color var(--transition);
+}
+
+.switch-link:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+/* 成功提示 */
+.login-success-tip {
+  text-align: center;
+  padding: 2rem 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.login-success-tip.show {
+  display: flex;
+}
+
+.login-success-tip .success-icon {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+}
+
+.login-success-tip p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+/* ========== 响应式 ========== */
+@media (max-width: 500px) {
+  .login-container {
+    padding: 2rem 1.2rem;
+  }
+
+  .login-tab {
+    font-size: 0.95rem;
+    padding: 0.6rem;
+  }
+
+  .submit-btn {
+    font-size: 0.95rem;
+  }
+}

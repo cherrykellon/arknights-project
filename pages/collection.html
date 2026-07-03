@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的收藏 - Arknights明日方舟同人站</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/collection.css">
+</head>
+<body>
+
+<nav class="global-nav">
+  <div class="nav-logo">
+    <div class="nav-logo-left">
+      <img src="../logo2.png" alt="Logo2" class="logo-top">
+      <span>Arknights 资料图鉴站</span>
+    </div>
+    <img src="../logo.png" alt="Logo1" class="logo-side">
+  </div>
+  <ul class="nav-menu">
+    <li><a href="../index.html">首页</a></li>
+    <li><a href="operator.html">干员查询</a></li>
+    <li><a href="skin.html">时装回廊</a></li>
+    <li class="nav-dropdown">
+        <a href="event.html">最新活动 <span class="dropdown-arrow">▼</span></a>
+        <ul class="dropdown-menu">
+          <li><a href="event.html#news0">联动活动</a></li>
+          <li><a href="event.html#news1">全新故事集</a></li>
+          <li><a href="event.html#news2">全息作战矩阵</a></li>
+          <li><a href="event.html#news3">集成战略新主题</a></li>
+          <li><a href="event.html#news4">SideStory复刻</a></li>
+        </ul>
+      </li>
+    <li><a href="lore.html">设定档案</a></li>
+    <li><a href="message.html">留言板</a></li>
+  </ul>
+  <div class="nav-tools">
+    <!-- JS 动态生成 -->
+  </div>
+</nav>
+
+<main class="collection-page">
+  <div class="page-title-bar">
+    <h1>我的收藏</h1>
+    <p id="collectionSummary">干员 <span id="colOpCount">0</span> 位 · 皮肤 <span id="colSkinCount">0</span> 套</p>
+  </div>
+
+  <!-- 分类切换 -->
+  <div class="collection-tabs">
+    <button class="col-tab active" data-tab="operator">干员收藏</button>
+    <button class="col-tab" data-tab="skin">皮肤收藏</button>
+  </div>
+
+  <!-- 干员收藏列表 -->
+  <section class="col-panel active" id="operatorPanel">
+    <div class="col-grid" id="operatorColGrid">
+      <!-- JS 动态生成 -->
+    </div>
+    <div class="col-empty" id="operatorEmpty" style="display:none;">
+      <div class="empty-icon">&#9733;</div>
+      <p>还没有收藏任何干员</p>
+      <a href="operator.html" class="go-link">去干员列表看看 &gt;</a>
+    </div>
+  </section>
+
+  <!-- 皮肤收藏列表 -->
+  <section class="col-panel" id="skinPanel">
+    <div class="col-grid" id="skinColGrid">
+      <!-- JS 动态生成 -->
+    </div>
+    <div class="col-empty" id="skinEmpty" style="display:none;">
+      <div class="empty-icon">&#9733;</div>
+      <p>还没有收藏任何皮肤</p>
+      <a href="skin.html" class="go-link">去时装回廊看看 &gt;</a>
+    </div>
+  </section>
+</main>
+
+<button class="back-top"><img src="../top.png" alt="返回顶部"></button>
+
+<footer class="global-footer">
+  <div class="footer-nav">
+    <a href="../index.html">首页</a>
+    <a href="operator.html">干员</a>
+    <a href="skin.html">皮肤</a>
+    <a href="event.html">活动</a>
+    <a href="lore.html">设定</a>
+    <a href="message.html">留言板</a>
+  </div>
+  <div class="footer-desc">
+    <p>本网站为同人学习展示项目，所有素材版权归属鹰角网络，禁止商用</p>
+    <p>Arknights同人资料站 (c) 2026</p>
+  </div>
+</footer>
+
+<script src="../js/global.js"></script>
+<script src="../data/operator-data.js"></script>
+<script src="../js/brand-data.js"></script>
+<script src="../js/collection.js"></script>
+</body>
+</html>

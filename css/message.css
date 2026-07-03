@@ -1,0 +1,291 @@
+/* ==========================================
+   Arknights 同人站 - 留言板样式 · 绿色系 · 直角
+   ========================================== */
+
+.post-area {
+  margin-bottom: 2.5rem;
+}
+
+.post-form {
+  background: var(--bg-card);
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+}
+
+.form-row {
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.post-form input,
+.post-form textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border-color);
+  background: #0a100c;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  transition: border-color var(--transition);
+  resize: vertical;
+}
+
+.post-form input:focus,
+.post-form textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(74,222,128,0.08);
+}
+
+.post-form textarea {
+  min-height: 100px;
+}
+
+.char-count {
+  text-align: right;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.3rem;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+#postBtn {
+  background: var(--accent-dark);
+  padding: 0.7rem 1.6rem;
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+#postBtn:hover {
+  background: var(--accent);
+  transform: translateY(-2px);
+}
+
+#postBtn:active {
+  transform: translateY(0);
+}
+
+.form-hint {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* 留言列表 */
+.msg-list {
+  margin-bottom: 3rem;
+}
+
+.msg-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.msg-item {
+  background: var(--bg-card);
+  padding: 1.2rem 1.5rem;
+  border: 1px solid transparent;
+  transition: all var(--transition);
+}
+
+.msg-item:hover {
+  border-color: var(--border-color);
+  box-shadow: var(--shadow);
+}
+
+.msg-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.6rem;
+}
+
+.msg-user {
+  font-weight: 600;
+  color: var(--accent);
+  font-size: 0.95rem;
+}
+
+.msg-user-img {
+  width: 20px;
+  height: 20px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+.msg-time {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.msg-content {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  font-size: 0.93rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.msg-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.8rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid rgba(30,58,40,0.4);
+}
+
+.msg-actions button {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.msg-actions button:hover {
+  color: var(--accent);
+}
+
+.msg-like-btn.liked {
+  color: var(--danger);
+}
+
+/* 编辑 & 删除按钮 */
+.msg-edit-btn,
+.msg-del-btn {
+  margin-left: auto;
+}
+
+.msg-edit-btn:last-of-type {
+  margin-left: 0.6rem;
+}
+
+.msg-edit-btn:hover {
+  color: var(--accent) !important;
+}
+
+.msg-del-btn:hover {
+  color: var(--danger) !important;
+}
+
+/* 编辑区域 */
+.msg-edit-area {
+  margin-top: 0.5rem;
+}
+
+.edit-textarea {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--accent);
+  background: #0a100c;
+  color: var(--text-primary);
+  font-size: 0.93rem;
+  font-family: inherit;
+  line-height: 1.7;
+  resize: vertical;
+  min-height: 80px;
+  outline: none;
+}
+
+.edit-textarea:focus {
+  box-shadow: 0 0 0 2px rgba(74,222,128,0.08);
+}
+
+.edit-actions {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+  justify-content: flex-end;
+}
+
+.edit-save-btn {
+  padding: 0.4rem 1rem;
+  font-size: 0.85rem;
+  background: var(--accent-dark);
+  color: #fff;
+  border: 1px solid var(--accent);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.edit-save-btn:hover {
+  background: #15803d;
+}
+
+.edit-cancel-btn {
+  padding: 0.4rem 1rem;
+  font-size: 0.85rem;
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.edit-cancel-btn:hover {
+  border-color: var(--text-muted);
+  color: var(--text-primary);
+}
+
+.msg-actions img {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 4px;
+}
+
+/* 分页 */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.pagination button {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 0.5rem;
+  background: var(--border-color);
+  font-size: 0.9rem;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: var(--accent-dark);
+  color: #fff;
+}
+
+.pagination button.active {
+  background: var(--accent-dark);
+  color: #fff;
+  font-weight: bold;
+}
+
+.pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.empty-msg {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-muted);
+}
+
+.empty-msg .icon-img {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 1rem;
+  opacity: 0.5;
+}
+
+@media (max-width: 600px) {
+  .form-actions { flex-direction: column; align-items: stretch; }
+  .form-hint { text-align: center; }
+  .msg-item { padding: 1rem; }
+}

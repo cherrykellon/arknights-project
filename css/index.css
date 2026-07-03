@@ -1,0 +1,369 @@
+/* ==========================================
+   Arknights 同人站 - 首页样式
+   半屏Banner · 绿色系 · 直角风格
+   ========================================== */
+
+/* ========== Banner 轮播区（上半屏） ========== */
+.banner-box {
+  margin: 0 calc(-50vw + 50%);
+  margin-bottom: 2rem;
+  width: 100vw;
+  position: relative;
+}
+
+.banner-swiper {
+  height: 50vh;
+  min-height: 360px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.6);
+}
+
+.swiper-item {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+  transform: scale(1.02);
+}
+
+.swiper-item.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.swiper-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Banner 遮罩 */
+.banner-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 40%;
+  background: linear-gradient(to top, rgba(10,15,10,1), transparent);
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Banner 指示器 */
+.banner-dots {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 5;
+}
+
+.banner-dot {
+  width: 12px;
+  height: 12px;
+  background: rgba(255,255,255,0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255,255,255,0.5);
+}
+
+.banner-dot.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 10px rgba(74,222,128,0.5);
+  width: 32px;
+}
+
+/* Banner 左右箭头 */
+.banner-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  background: rgba(0,0,0,0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: #fff;
+  z-index: 5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(4px);
+}
+
+.banner-arrow:hover {
+  background: rgba(74,222,128,0.4);
+}
+
+.banner-arrow.prev { left: 20px; }
+.banner-arrow.next { right: 20px; }
+
+/* ========== PV 播放区域 ========== */
+.pv-player {
+  margin-top: 0;
+  display: flex;
+  gap: 1.5rem;
+  background: var(--bg-card);
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+}
+
+.pv-iframe {
+  width: 520px;
+  height: 292px;
+  flex-shrink: 0;
+}
+
+.pv-desc {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.pv-desc h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: #e8f5e9;
+}
+
+.pv-desc p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/* ========== 热门干员精选 ========== */
+.hot-operator {
+  margin-bottom: 2rem;
+}
+
+.operator-scroll {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.operator-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.operator-card {
+  min-width: 180px;
+  max-width: 190px;
+  background: var(--bg-card);
+  overflow: hidden;
+  text-align: center;
+  padding: 0;
+  cursor: pointer;
+  transition: all var(--transition);
+  border: 1px solid transparent;
+}
+
+.operator-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--accent-dark);
+}
+
+.operator-card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.operator-card h4 {
+  margin: 0.6rem 0 0.2rem;
+  font-size: 0.9rem;
+}
+
+.operator-card .op-star {
+  color: var(--accent);
+  font-size: 0.8rem;
+  margin-bottom: 0.2rem;
+}
+
+.operator-card p {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  padding: 0 0.4rem;
+}
+
+.scroll-btn {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.scroll-btn button {
+  width: 38px;
+  height: 38px;
+  background: var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  transition: all var(--transition);
+}
+
+.scroll-btn button:hover {
+  background: var(--accent-dark);
+  color: #fff;
+}
+
+/* ========== 皮肤预览区 ========== */
+.skin-preview {
+  margin-bottom: 2rem;
+}
+
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+
+.more-btn {
+  color: var(--accent);
+  font-size: 0.95rem;
+  transition: color var(--transition);
+}
+
+.more-btn:hover {
+  color: var(--accent-hover);
+}
+
+.skin-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+
+.skin-card {
+  overflow: hidden;
+  background: transparent;
+  cursor: pointer;
+  transition: all var(--transition);
+  border: 1px solid transparent;
+}
+
+.skin-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-dark);
+}
+
+.skin-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.skin-info {
+  background: var(--bg-card);
+  padding: 0.6rem 0.8rem;
+}
+
+.skin-info h5 {
+  margin-bottom: 0.2rem;
+  font-size: 0.9rem;
+}
+
+.skin-info span {
+  font-size: 0.78rem;
+  color: var(--accent);
+}
+
+/* ========== 活动资讯 ========== */
+.event-news {
+  margin-bottom: 2rem;
+}
+
+.event-content {
+  display: flex;
+  gap: 2rem;
+  background: var(--bg-card);
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+}
+
+.event-poster {
+  flex-shrink: 0;
+}
+
+.event-poster img {
+  width: 320px;
+  height: 100%;
+  object-fit: cover;
+}
+
+.event-text {
+  flex: 1;
+}
+
+.event-text h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #e8f5e9;
+}
+
+.event-list {
+  margin: 1rem 0;
+  padding-left: 0;
+}
+
+.event-list li {
+  padding: 0.5rem 0;
+  color: var(--text-secondary);
+  border-bottom: 1px solid rgba(30,58,40,0.5);
+  font-size: 0.93rem;
+}
+
+.event-list li:last-child {
+  border-bottom: none;
+}
+
+.event-list li::before {
+  content: '>';
+  color: var(--accent);
+  margin-right: 8px;
+}
+
+.event-text .more-btn {
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+/* ========== 响应式 ========== */
+@media (max-width: 900px) {
+  .banner-swiper {
+    height: 40vh;
+    min-height: 250px;
+  }
+
+  .pv-player { flex-direction: column; }
+  .pv-iframe { width: 100%; height: auto; aspect-ratio: 16/9; }
+  .skin-grid { grid-template-columns: repeat(2, 1fr); }
+  .event-content { flex-direction: column; }
+  .event-poster img { width: 100%; max-height: 200px; }
+}
+
+@media (max-width: 600px) {
+  .banner-swiper {
+    height: 35vh;
+    min-height: 200px;
+  }
+
+  .banner-arrow { width: 36px; height: 36px; }
+
+  .skin-grid { grid-template-columns: 1fr 1fr; }
+  .operator-card { min-width: 150px; max-width: 160px; }
+  .operator-card img { max-height: 200px; }
+}

@@ -1,0 +1,360 @@
+/* ==========================================
+   Arknights 同人站 - 皮肤图鉴样式 · 绿色系 · 直角
+   ========================================== */
+
+.skin-tip-bar {
+  background: rgba(74,222,128,0.08);
+  color: var(--text-secondary);
+  padding: 12px 16px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(74,222,128,0.15);
+  font-size: 0.9rem;
+}
+
+.tip-icon {
+  color: var(--accent);
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.back-gallery-btn {
+  margin-bottom: 20px;
+}
+
+.back-gallery-btn a {
+  color: var(--accent);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.back-gallery-btn a:hover {
+  color: var(--accent-hover);
+}
+
+/* 新皮肤轮播 */
+.new-skin-swiper {
+  margin-bottom: 32px;
+}
+
+.swiper-title {
+  margin-bottom: 12px;
+  color: #cbd5e0;
+  font-size: 1.15rem;
+}
+
+.swiper-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.swiper-track {
+  display: flex;
+  gap: 16px;
+  transition: transform 0.4s ease;
+}
+
+.new-skin-card {
+  min-width: 180px;
+  background: var(--bg-card);
+  overflow: hidden;
+  transition: transform var(--transition);
+  padding: 0;
+}
+
+.new-skin-card:hover {
+  transform: translateY(-3px);
+}
+
+.new-skin-card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.new-skin-card .skin-name {
+  padding: 8px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.swiper-prev, .swiper-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+}
+
+.swiper-prev:hover, .swiper-next:hover {
+  background: rgba(74,222,128,0.4);
+}
+
+.swiper-prev { left: 8px; }
+.swiper-next { right: 8px; }
+
+/* 品牌总览 */
+.view-title {
+  margin-bottom: 20px;
+  color: #cbd5e0;
+  font-size: 1.15rem;
+}
+
+.brand-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.brand-card {
+  background: #0a0a0a;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.brand-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+.brand-card.active {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.brand-logo-box {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0a0a0a;
+  padding: 10px;
+}
+
+.brand-logo-box img {
+  max-width: 85%;
+  max-height: 85%;
+  object-fit: contain;
+}
+
+.brand-name {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 7px 0;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+/* 品牌详情 */
+.brand-banner-wrap {
+  display: flex;
+  background: #0a0a0a;
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+
+.banner-img-box {
+  flex: 0 0 70%;
+}
+
+.banner-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 300px;
+}
+
+.brand-desc-box {
+  flex: 0 0 30%;
+  padding: 28px 18px;
+  background: #0a0a0a;
+  color: #ccc;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.brand-desc-box img {
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.brand-tag {
+  text-align: center;
+}
+
+.brand-tag span {
+  background: #111;
+  color: #fff;
+  padding: 4px 14px;
+  font-size: 0.9rem;
+}
+
+.brand-desc-text {
+  line-height: 1.8;
+  font-size: 13px;
+  color: #aaa;
+  white-space: pre-line;
+}
+
+/* 系列皮肤列表 */
+.series-skin-list .list-title {
+  margin-bottom: 20px;
+  color: #cbd5e0;
+}
+
+.series-skin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.series-skin-item {
+  background: var(--bg-card);
+  overflow: hidden;
+  text-align: center;
+  transition: all var(--transition);
+  border: 1px solid transparent;
+}
+
+.series-skin-item .skin-tag {
+  background: #15803d;
+  color: #fff;
+  font-size: 10px;
+  padding: 1px 6px;
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.series-skin-item img {
+  width: 100%;
+  height: auto;
+  max-height: 260px;
+  object-fit: contain;
+}
+
+.series-skin-item .skin-name {
+  padding: 4px 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.skin-btn-group {
+  display: flex;
+  gap: 4px;
+  padding: 0 4px 8px;
+  justify-content: center;
+}
+
+.skin-btn-group button {
+  padding: 3px 8px;
+  font-size: 11px;
+}
+
+.view-full-btn {
+  background: var(--accent-dark);
+  color: #fff;
+}
+
+.view-full-btn:hover {
+  background: var(--accent);
+}
+
+.collect-skin-btn {
+  background: var(--border-color);
+  color: var(--text-secondary);
+}
+
+.collect-skin-btn:hover {
+  background: var(--border-light);
+  color: #fff;
+}
+
+.collect-skin-btn.collected {
+  background: var(--danger);
+  color: #fff;
+}
+
+/* 搜索 */
+.skin-filter {
+  background: var(--bg-card);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--border-color);
+}
+
+.search-results {
+  margin-top: 1.5rem;
+}
+
+.search-results h4 {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.search-results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 14px;
+}
+
+/* 大图弹窗 */
+.big-img {
+  width: 100%;
+  margin-bottom: 1rem;
+  max-height: 70vh;
+  object-fit: contain;
+  background: #000;
+}
+
+.img-info {
+  text-align: center;
+}
+
+.img-info h3 {
+  margin-bottom: 0.4rem;
+}
+
+.img-info p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.save-btn {
+  background: var(--accent-dark);
+  padding: 0.6rem 1.5rem;
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+}
+
+.save-btn:hover {
+  background: var(--accent);
+}
+
+@media (max-width: 1200px) {
+  .brand-banner-wrap {
+    flex-direction: column;
+  }
+  .banner-img-box { flex: none; width: 100%; }
+  .brand-desc-box { flex: none; width: 100%; }
+}
+
+@media (max-width: 768px) {
+  .brand-logo-box { height: 120px; }
+  .new-skin-card { min-width: 110px; }
+  .new-skin-card img { max-height: 160px; }
+}
